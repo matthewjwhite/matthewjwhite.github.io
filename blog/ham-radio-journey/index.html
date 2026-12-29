@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>matt@home</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+<div id="boot">
+  <div class="boot-inner"></div>
+</div>
+
+<div class="wrapper">
+
+  <aside class="sidebar">
+    <a href="/">
+        <img class="profile-pic" src="/img/me.jpg" alt="profile">
+    </a>
+
+    <div>
+        <h1><a href="/">matt white</a></h1>
+        <p>software engineer</p>
+
+        <div style="margin-top:12px;">
+            <a href="https://github.com/matthewjwhite">
+                github ↗
+            </a>
+        </div>
+    </div>
+</aside>
+
+
+  <main class="main">
+    <div class="header">
+    <div class="status">
+        <span class="status-dot"></span>
+        ONLINE
+    </div>
+
+    <button class="toggle" onclick="toggleTheme()">🌞</button>
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+
+    <div id="menu" class="menu">
+        <a href="/">Home</a>
+        <a href="/blog/">Blog</a>
+    </div>
+
+    <div class="title">
+        
+        ~/blog/ham-radio-journey $ <span class="cursor"></span>
+    </div>
+</div>
+
+
+    
+<div class="section">
+    <h3>Ham Radio Journey</h3>
+    <div class="meta">
+        2026-12-28
+        <p>I recently earned my General license in US amateur radio
+and on December 22nd I made my first (with my own radio) HF contact.</p>
+<p>Having an amateur radio license is a useful tool for emergency situations
+and just plain fun to mess around with!
+This post covers my journey into ham radio with zero background in electronics
+and how you can also start your own journey.</p>
+<h3 id="how-i-became-interested-in-ham-radio">How I Became Interested in Ham Radio</h3>
+<p>Since the pandemic, I&rsquo;ve become very interested in hiking and camping.
+Hiking gives you access to incredible views you can&rsquo;t access from a vehicle.
+Camping is generally way cheaper than a hotel
+and gives you access to amazing views that you can&rsquo;t get from a hotel room.</p>
+<p>Having the knowledge and equipment to live in the elements
+for a few days can also be extremely useful.
+This isn&rsquo;t just a hypothetical, it&rsquo;s a reality:
+in 2024, Hurricane Helene devastated my home state,
+leaving thousands displaced.
+Emergency equipment can save lives
+and a radio in particular can be an invaluable communication tool in dire situations.</p>
+<p>In short, my interest in radio naturally grew out of my interest for hiking and camping.</p>
+<h3 id="basics-of-radio">Basics of Radio</h3>
+<p>You are of course familiar with local radio stations
+and are likely familiar with walkie talkies.
+Local radio stations typically broadcast music and
+people typically use walkie talkies to talk to each other for personal communications.
+You may even be familiar with CB radio.</p>
+<p>When I was first researching radio as an emergency communication tool,
+I really wanted to understand how I could use it for long-distance
+(as in, beyond line-of-sight) communications.
+After a few Google searches I quickly found that walkie talkies are not suitable for long-distance communications.
+If you are in line-of-sight of your party, you will most likely be able to hear them,
+but beyond that you will likely be out of luck!</p>
+<p>I then found out about something called <a href="https://en.wikipedia.org/wiki/General_Mobile_Radio_Service">GMRS</a>.
+This is similar to <a href="https://en.wikipedia.org/wiki/Family_Radio_Service">FRS</a> (what walkie talkies use)
+in that it&rsquo;s easy to start using
+(you need a license, but there is no test involved - just pay the FCC),
+but allows you to hit devices called repeaters
+that enable your transmissions to go much farther than line-of-sight!
+A repeater basically receives your transmission
+and <em>repeats</em> it out.
+Rather than your signal reaching another person,
+it reaches the repeater and the repeater simply retransmits it.
+If the repeater is connected to a network of other repeaters, it can go even further!</p>
+<p>But still, GMRS has its limits.
+Through GMRS, you only have access to a small portion of what is
+referred to as UHF (Ultra High Frequency spectrum, from 300MHz to 3GHz).</p>
+<h3 id="introduction-to-amateur-radio">Introduction to Amateur Radio</h3>
+<p>More searches led me to the wonderful world of amateur radio, commonly referred to as ham radio.
+You can think of ham radio as GMRS on steroids.
+Even with the most basic amateur radio license (Technician Class),
+you not only get access to more of the UHF spectrum, but VHF as well (30MHz to 300MHz).
+Additionally, there are <em>way</em> more UHF/VHF amateur radio repeaters than GMRS.
+Amateur radio is also a long-standing tradition with a worldwide, vibrant community of enthusiasts.
+GMRS doesn&rsquo;t quite have the same vibe, but is still an extremely valuable tool.
+In my home state, there is a repeater network that anyone with a Technician license can use
+that covers most of the state.</p>
+<p>All Amateur Radio license classes (there are 3: Technician, General, Amateur Extra) require a test.
+In my experience, simply reading the <a href="https://www.arrl.org/ham-radio-license-manual">Technician License manual</a> from the ARRL
+(National Association for Amateur Radio) was enough to pass the exam.
+The test covers basic electronics, formulas, and information on laws and regulations.
+Nothing too crazy!
+I spent 20 or so minutes each morning reading the manual
+until I eventually finished it.
+Once I finished reading the manual, I studied using <a href="https://hamstudy.org/">hamstudy.org</a>,
+an amazing website that includes all questions/answers on the test in a flashcard format.</p>
+<h3 id="why-jump-to-general">Why Jump to General?</h3>
+<p>Now, why might one want to jump from Technician to the next level (General)?
+This is where things really get interesting&hellip;</p>
+<p>Similar to FRS and GMRS, UHF/VHF amateur radio is still for the most part line-of-sight.
+Repeaters allow you to extend that line-of-sight range,
+but they are often maintained by clubs,
+meaning you are relying on infrastructure you don&rsquo;t own
+that doesn&rsquo;t have any sort of guaranteed availability.</p>
+<p>With General, you unlock the HF spectrum (3MHz to 30MHz) where signals tend to take on a totally different behavior.
+Rather than staying line-of-sight, HF signals tend to bounce off the atmosphere, providing a natural means
+to extend the path of your signal.
+In other words, <strong>HF signals can travel long distances without any equipment other than your own radio/antenna</strong>.
+This opens up a world of possibilities (no pun intended 😉).
+HF operators commonly transmit signals that reach the other side of the planet.</p>
+<h3 id="not-straightforward">Not Straightforward!</h3>
+<p>Whereas statewide communications on UHF/VHF are possible
+with a basic handheld radio hitting a repeater connected to a network,
+worldwide communications over HF generally require a lot more planning and equipment!</p>
+<p>HF radios tend to be <em>a lot more</em> more expensive
+and <em>a lot more</em> feature-packed.
+Further, lots of factors go into how well your signal is received.
+These mainly include, but are definitely not limited to:</p>
+<ol>
+<li>The length and configuration of the antenna, and how well it&rsquo;s tuned.</li>
+<li>How much power you&rsquo;re transmitting with.</li>
+<li>The band (frequency range you&rsquo;re transmitting on) and its atmospheric conditions.
+Band conditions vary throughout the day and year.</li>
+</ol>
+<h3 id="my-experience-going-to-general">My Experience Going to General</h3>
+<p>For a few years I actually lost interest in the hobby.
+I had purchased the General license manual,
+but put it down after finding it harder to follow than the Technician license manual.
+Years passed until I found that my uncle had gotten his General license and was on his way to becoming an Amateur Extra.
+I realized I had to step it up, or otherwise buy a new manual (the question bank resets every few years) or not become a General licensee at all.</p>
+<p>Pedal to the metal, I ended up passing the test,
+but not as cleanly as I would have hoped.
+In the end, I relied way more on memorization via <a href="https://hamstudy.org/">hamstudy.org</a> than I would have liked to.
+The electronics concepts and math are significantly  more complicated
+in the General manual than the Technician.
+This left me with a much harder time after passing the test to figure out what to buy.</p>
+<p>Though the experience was initially a little defeating, I nonetheless persisted.
+I spent a few afternoons asking ChatGPT to walk through a basic HF setup with me &ldquo;like I&rsquo;m 5 years old&rdquo;,
+branching off further and further into more and more granular details
+until I felt I had a decent enough understanding of the main elements of an HF setup
+and <em>why</em> they were required.
+I would have ChatGPT summarize our long conversations into concise sets of notes
+that I could save for later when needed.
+I would re-read its output and ask more questions, and on and on.
+This really helped to reinforce some of the concepts from the license manual that I didn&rsquo;t initially understand.</p>
+<p>Eventually I talked to ChatGPT about my specific usecase: being able to go on a hike and get on the air.
+It put together different shopping lists for me with different popular radios, recommended antennas, etc.</p>
+<h3 id="what-i-purchased">What I Purchased</h3>
+<p>Ultimately, I landed on the following:</p>
+<ul>
+<li><strong>Radio:</strong> <a href="https://www.radioddity.com/products/xiegu-g90-hf-transceiver">Xiegu G90</a>
+<ul>
+<li>This is a wonderfully compact radio at only ~3 pounds!
+It also came with a cooling fan and digital interface!</li>
+<li>Though limited to 20W output, I found that
+<a href="https://www.youtube.com/watch?v=-XU3tekvoEc">there ultimately isn&rsquo;t a huge difference between 20W and 100W</a>.</li>
+<li>The only similarly-sized 100W radio I could find in my price range was the Yaesu FT-891.
+This is widely considered to be a &ldquo;better&rdquo; radio,
+but it lacks several key features that the G90 has out the box.
+Ultimately I gave up on 100W and settled for the G90&rsquo;s 20W.</li>
+<li>The G90 has a built-in antenna tuner <a href="https://www.youtube.com/watch?v=OnmNIXAi9ac">that will tune just about anything</a>.</li>
+<li>The G90 has a built-in waterfall display.
+It&rsquo;s very small, but is still clear enough for operation!
+The FT-891 doesn&rsquo;t have one!</li>
+</ul>
+</li>
+<li><strong>Antenna:</strong> <a href="https://chameleonantenna.com/products/cha-lefs-feather">Chameleon LEFS Feather</a>
+<ul>
+<li>Advertised as good without a tuner on the 40/20/15/10m bands,
+and with a tuner on 30/17/12m bands,
+I figured this was a great option for a newbie.
+Ultimately I didn&rsquo;t want to rely entirely on the tuner (what if it breaks?).</li>
+<li>This antenna is super lightweight, making it very packable and lighter on the mast.</li>
+<li>This is an end-fed half-wave (EFHW) antenna, meaning it&rsquo;s a single line of wire that you can slope
+from the top of the mast (where it hangs from) to where you hook it to the radio.
+This straightforward configuration appealed to me as a newbie.</li>
+</ul>
+</li>
+<li><strong>Coaxial Cable:</strong> <a href="https://chameleonantenna.com/products/cha-rg-316">Chamelon RG-316</a> (15-foot)
+<ul>
+<li>Also super lightweight and recommended by Chameleon for the antenna.</li>
+<li>RG-316 is known to have high loss, but at 15 feet it&rsquo;s more or less negligible (according to ChatGPT).</li>
+</ul>
+</li>
+<li><strong>Battery:</strong> <a href="https://www.bioennopower.com/products/12volt-12ah-lifepo4-battery">Bioenno BLF-1212A</a>
+<ul>
+<li>A 12Ah battery, which according to ChatGPT would keep me on the air for at least a few hours at full power.</li>
+</ul>
+</li>
+<li><strong>Mast:</strong> <a href="https://hamradiodude.com/product/lil-dude-6-ld6-v2-carbon-fiber-portable-mast">HRD LD6 V2</a>
+<ul>
+<li>I decided to go with a mast to keep antenna deployment simple,
+though techncially an antenna is just as effective hung from a tree.
+I had to wait quite some time for this to go back in stock.</li>
+<li>This mast had the best height-to-weight ratio for what I could realistically see my self hiking around with
+in a backpack. It extends to 6m and condenses to only 16 inches.</li>
+<li>My understanding is that the higher up you can get the antenna the better,
+such that 6m may be too limiting.
+However, ChatGPT and other research led me to believe that it would be suitable
+at least for national contacts, and international as well depending on band conditions.</li>
+</ul>
+</li>
+</ul>
+<p>All hooked up together, the above looks roughly as follows:</p>
+<div class="highlight"><pre tabindex="0" style="color:#c9c9c9;background-color:#282c34;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>TOP OF MAST
+</span></span><span style="display:flex;"><span>   |\
+</span></span><span style="display:flex;"><span>   | \  ANTENNA END WITH WINDER,
+</span></span><span style="display:flex;"><span>   |  \ WINDER HAS HOLE FOR TYING TO MAST
+</span></span><span style="display:flex;"><span>   |   \
+</span></span><span style="display:flex;"><span>   |    \
+</span></span><span style="display:flex;"><span>6m |     \  SLOPING ANTENNA
+</span></span><span style="display:flex;"><span>   |      \
+</span></span><span style="display:flex;"><span>   |       \
+</span></span><span style="display:flex;"><span>   |        \
+</span></span><span style="display:flex;"><span>   |         \                  
+</span></span><span style="display:flex;"><span>   |          \       COAX       
+</span></span><span style="display:flex;"><span>   |           \----------------- RADIO --- BATTERY
+</span></span></code></pre></div><h3 id="an-unfortunate-detour">An Unfortunate Detour</h3>
+<p>After finally receiving all my equipment,
+I was eager to get on the air!</p>
+<p>However, my heart dropped when I found I couldn&rsquo;t connect my radio to the battery&hellip;
+The included cable,
+which had a <a href="https://en.wikipedia.org/wiki/Anderson_Powerpole">Powerpole connector</a> on one end,
+did not have a connector on the other end!</p>
+<p>After much research, I found that it&rsquo;s <em>very common</em> for radio manufacturers to ship cables without connectors.
+There is no one connector type that is going to work for everyone&rsquo;s power supply
+(in my case, portable battery with a Powerpole connector).
+I found that I would also need a Powerpole crimper to install the connector.
+I purchased the crimper (which came with a set of connectors) on Amazon for $30.
+After screwing things up a few times (again, I have no background in electronics),
+I eventually got a working connection.</p>
+<h4 id="before">Before</h4>
+<p><img src="/img/cable-before.jpg" alt="Wires"></p>
+<p><em>Pre-stripped cable lacking Powerpole connector on one end.</em></p>
+<h4 id="after">After</h4>
+<p><img src="/img/cable-after.jpg" alt="Wires"></p>
+<p><em>Success! Finally a good connector after screwing it up a million times.
+Notice how much shorter the wires are now 😅.
+You live and you learn!</em></p>
+<h3 id="finally-time-to-setup">(Finally) Time to Setup</h3>
+<p>After installing the Powerpole connector, it was <em>finally</em> time to get on the air!</p>
+<p>I tied the antenna winder to the top of the mast with a simple loop with paracord
+and slowly drew out the antenna as far back as I could.
+Eventually I hit the end of the backyard, unable to get a solid sloping configuration.
+The antenna is 60 feet,
+so it requires a lot of space to get a good slope from only 6m off the ground!
+I was left with the antenna awkwardly hanging midway off a tree branch,
+from where it sharply dropped to the ground and was left coiled up for the remainder of its length.
+Definitely not an ideal antenna setup, but lacking enough space to try something else,
+I decided to just power on the radio and see what I could do.</p>
+<p>Attempting to emulate my ideal campground setup, I grabbed a bucket from the garage
+and placed the radio and its battery pack side-by-side, hooking the coax to the radio.</p>
+<p><img src="/img/radio.jpg" alt="Radio"></p>
+<p><em>My primitive bucket setup!</em></p>
+<h3 id="first-contact">First Contact</h3>
+<p>Knowing that 10m is a popular band, I flipped around through the waterfall trying to see
+if I could find anyone transmitting. Unfortunately, nothing.
+It&rsquo;s possible this was due to bad atmospheric conditions or my poor antenna setup.
+I checked the band conditions on <a href="https://solar.w5mmw.net/">w5mmw.net</a>
+and it reported that 40m was good.
+I switched to the 40m band on my radio, hit <code>TUNE</code>, and I immediately noticed some strong signals!
+Clearly I had done something right!</p>
+<p>I came across an operator calling &ldquo;CQ POTA&rdquo; (roughly indicating: I am listening for contacts,
+and I am currently located in a park) and decided to throw out my call sign.</p>
+<p>Lo and behold, he repeated my call sign
+and gave me a <a href="https://www.hamradioschool.com/articles/practical-signal-reports.html">&ldquo;55&rdquo; signal report</a>,
+which wasn&rsquo;t terrible at all for my very first attempt!
+The operator on the other end was in Tennessee, and unfortunately through my excitement
+I forgot to capture the ID of his park, so I am not sure how far away exactly he was.
+Continuing to skip around the band, I could faintly make out other operators transmitting from Florida, Kentucky, Georgia, etc.,
+but could not hear anyone clear enough to attempt another transmission.
+Again, likely the poor antenna deployment.</p>
+<h3 id="whats-next-for-me">What&rsquo;s Next for Me?</h3>
+<p>First things first, I need to get my antenna situation resolved.
+For my next attempt, I will likely visit a local park with more available space.</p>
+<p>Beyond this, I am very interested in trying out digital modes.
+Digital modes, in contrast to analog modes (ex. voice), transmit data.
+You generally do not <em>listen</em> to digital transmissions, instead you plug your radio
+into a device (ex. laptop) capable of decoding the transmission.
+With digital modes you can transmit text messages (ex. JS8Call),
+images (ex. SSTV), and much, much more.</p>
+<p>I have also attended some local ham events and met some really kind people
+who are willing to answer all my &ldquo;stupid&rdquo; questions. At one of these events,
+I had the opportunity to use a satellite as a repeater (!), which is a neat way to make
+long-distance contacts on VHF/UHF.</p>
+<h3 id="conclusion">Conclusion</h3>
+<p>With a little bit of studying, you can very easily talk to people far away with a repeater on UHF/VHF.
+With a little bit of perseverance, you can talk to people all over the world on HF.</p>
+<p>Ham radio is a wonderful hobby for nerds of all kinds,
+with or without electronics experience.</p>
+<p>Thank you for reading, I hope you found this useful.</p>
+
+    </div>
+</div>
+
+
+    <footer class="meta">
+    systems running · state: stable · uptime: unknown · est. 2026
+</footer>
+
+  </main>
+
+</div>
+
+<script src="/js/script.js"></script>
+</body>
+</html>

@@ -6,8 +6,15 @@
     <description>Recent content in Home on </description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 27 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://mattwhite.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ham Radio Journey</title>
+      <link>https://mattwhite.io/blog/ham-radio-journey/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://mattwhite.io/blog/ham-radio-journey/</guid>
+      <description>&lt;p&gt;I recently earned my General license in US amateur radio&#xA;and on December 22nd I made my first (with my own radio) HF contact.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A New Site</title>
       <link>https://mattwhite.io/blog/a-new-site/</link>
